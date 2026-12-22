@@ -1,0 +1,5 @@
+import IssuesPage from "@/features/issues/components/issues-page";
+
+export default function IssuesRoute() {
+    return <IssuesPage />;
+}
